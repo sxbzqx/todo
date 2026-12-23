@@ -1,0 +1,23 @@
+# AI assistant configuration
+.claude/
+CLAUDE.md
+AGENTS.md
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Rust build artifacts
+target/
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
